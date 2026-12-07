@@ -1,0 +1,3 @@
+D:/Work/DB_Scratch/Database/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+D:/Work/DB_Scratch/Database/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+D:/Work/DB_Scratch/Database/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

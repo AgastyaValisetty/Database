@@ -1,0 +1,300 @@
+Start testing: Dec 07 19:23 India Standard Time
+----------------------------------------------------------
+1/11 Testing: DiskManagerTest.WriteAndReadSinglePage
+1/11 Test: DiskManagerTest.WriteAndReadSinglePage
+Command: "D:/Work/DB_Scratch/Database/build/disk_manager_test.exe" "--gtest_filter=DiskManagerTest.WriteAndReadSinglePage" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"DiskManagerTest.WriteAndReadSinglePage" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.WriteAndReadSinglePage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.WriteAndReadSinglePage
+[       OK ] DiskManagerTest.WriteAndReadSinglePage (6 ms)
+[----------] 1 test from DiskManagerTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.WriteAndReadSinglePage" end time: Dec 07 19:23 India Standard Time
+"DiskManagerTest.WriteAndReadSinglePage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/11 Testing: DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen
+2/11 Test: DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen
+Command: "D:/Work/DB_Scratch/Database/build/disk_manager_test.exe" "--gtest_filter=DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen
+[       OK ] DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen (7 ms)
+[----------] 1 test from DiskManagerTest (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen" end time: Dec 07 19:23 India Standard Time
+"DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/11 Testing: DiskManagerTest.RandomOffsetAccessAndOverwrite
+3/11 Test: DiskManagerTest.RandomOffsetAccessAndOverwrite
+Command: "D:/Work/DB_Scratch/Database/build/disk_manager_test.exe" "--gtest_filter=DiskManagerTest.RandomOffsetAccessAndOverwrite" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"DiskManagerTest.RandomOffsetAccessAndOverwrite" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.RandomOffsetAccessAndOverwrite
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.RandomOffsetAccessAndOverwrite
+[       OK ] DiskManagerTest.RandomOffsetAccessAndOverwrite (0 ms)
+[----------] 1 test from DiskManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.RandomOffsetAccessAndOverwrite" end time: Dec 07 19:23 India Standard Time
+"DiskManagerTest.RandomOffsetAccessAndOverwrite" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/11 Testing: DiskManagerTest.ReadPastEndOfFileReturnsZeros
+4/11 Test: DiskManagerTest.ReadPastEndOfFileReturnsZeros
+Command: "D:/Work/DB_Scratch/Database/build/disk_manager_test.exe" "--gtest_filter=DiskManagerTest.ReadPastEndOfFileReturnsZeros" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"DiskManagerTest.ReadPastEndOfFileReturnsZeros" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.ReadPastEndOfFileReturnsZeros
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.ReadPastEndOfFileReturnsZeros
+[       OK ] DiskManagerTest.ReadPastEndOfFileReturnsZeros (1 ms)
+[----------] 1 test from DiskManagerTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.ReadPastEndOfFileReturnsZeros" end time: Dec 07 19:23 India Standard Time
+"DiskManagerTest.ReadPastEndOfFileReturnsZeros" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/11 Testing: DiskManagerTest.InvalidOperationsThrow
+5/11 Test: DiskManagerTest.InvalidOperationsThrow
+Command: "D:/Work/DB_Scratch/Database/build/disk_manager_test.exe" "--gtest_filter=DiskManagerTest.InvalidOperationsThrow" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"DiskManagerTest.InvalidOperationsThrow" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.InvalidOperationsThrow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.InvalidOperationsThrow
+[       OK ] DiskManagerTest.InvalidOperationsThrow (0 ms)
+[----------] 1 test from DiskManagerTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.InvalidOperationsThrow" end time: Dec 07 19:23 India Standard Time
+"DiskManagerTest.InvalidOperationsThrow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/11 Testing: BitmapPageTest.InitialStateAllFree
+6/11 Test: BitmapPageTest.InitialStateAllFree
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.InitialStateAllFree" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.InitialStateAllFree" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.InitialStateAllFree
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.InitialStateAllFree
+[       OK ] BitmapPageTest.InitialStateAllFree (0 ms)
+[----------] 1 test from BitmapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.InitialStateAllFree" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.InitialStateAllFree" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/11 Testing: BitmapPageTest.AllocateAndDeallocateBasic
+7/11 Test: BitmapPageTest.AllocateAndDeallocateBasic
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.AllocateAndDeallocateBasic" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.AllocateAndDeallocateBasic" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.AllocateAndDeallocateBasic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.AllocateAndDeallocateBasic
+[       OK ] BitmapPageTest.AllocateAndDeallocateBasic (0 ms)
+[----------] 1 test from BitmapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.AllocateAndDeallocateBasic" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.AllocateAndDeallocateBasic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/11 Testing: BitmapPageTest.ReusesLowestFreedOffset
+8/11 Test: BitmapPageTest.ReusesLowestFreedOffset
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.ReusesLowestFreedOffset" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.ReusesLowestFreedOffset" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.ReusesLowestFreedOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.ReusesLowestFreedOffset
+[       OK ] BitmapPageTest.ReusesLowestFreedOffset (0 ms)
+[----------] 1 test from BitmapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.ReusesLowestFreedOffset" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.ReusesLowestFreedOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/11 Testing: BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse
+9/11 Test: BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse
+[       OK ] BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse (0 ms)
+[----------] 1 test from BitmapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/11 Testing: BitmapPageTest.FillToCapacityAndReclaim
+10/11 Test: BitmapPageTest.FillToCapacityAndReclaim
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.FillToCapacityAndReclaim" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.FillToCapacityAndReclaim" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.FillToCapacityAndReclaim
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.FillToCapacityAndReclaim
+[       OK ] BitmapPageTest.FillToCapacityAndReclaim (1 ms)
+[----------] 1 test from BitmapPageTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.FillToCapacityAndReclaim" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.FillToCapacityAndReclaim" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/11 Testing: BitmapPageTest.OverlayInsideRawPageBuffer
+11/11 Test: BitmapPageTest.OverlayInsideRawPageBuffer
+Command: "D:/Work/DB_Scratch/Database/build/bitmap_page_test.exe" "--gtest_filter=BitmapPageTest.OverlayInsideRawPageBuffer" "--gtest_also_run_disabled_tests"
+Directory: D:/Work/DB_Scratch/Database/build
+"BitmapPageTest.OverlayInsideRawPageBuffer" start time: Dec 07 19:23 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from D:/Work/DB_Scratch/Database/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitmapPageTest.OverlayInsideRawPageBuffer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitmapPageTest
+[ RUN      ] BitmapPageTest.OverlayInsideRawPageBuffer
+[       OK ] BitmapPageTest.OverlayInsideRawPageBuffer (0 ms)
+[----------] 1 test from BitmapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BitmapPageTest.OverlayInsideRawPageBuffer" end time: Dec 07 19:23 India Standard Time
+"BitmapPageTest.OverlayInsideRawPageBuffer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 07 19:23 India Standard Time

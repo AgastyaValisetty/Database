@@ -1,0 +1,37 @@
+{
+  "tests": 5,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "DiskManagerTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "WriteAndReadSinglePage",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/disk_manager_test.cpp",
+          "line": 27
+        },
+        {
+          "name": "PersistenceAndFreeSpaceAcrossReopen",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/disk_manager_test.cpp",
+          "line": 50
+        },
+        {
+          "name": "RandomOffsetAccessAndOverwrite",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/disk_manager_test.cpp",
+          "line": 89
+        },
+        {
+          "name": "ReadPastEndOfFileReturnsZeros",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/disk_manager_test.cpp",
+          "line": 112
+        },
+        {
+          "name": "InvalidOperationsThrow",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/disk_manager_test.cpp",
+          "line": 124
+        }
+      ]
+    }
+  ]
+}

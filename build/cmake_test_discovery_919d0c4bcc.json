@@ -1,0 +1,42 @@
+{
+  "tests": 6,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BitmapPageTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "InitialStateAllFree",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 11
+        },
+        {
+          "name": "AllocateAndDeallocateBasic",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 22
+        },
+        {
+          "name": "ReusesLowestFreedOffset",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 42
+        },
+        {
+          "name": "DoubleFreeAndOutOfBoundsReturnFalse",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 68
+        },
+        {
+          "name": "FillToCapacityAndReclaim",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 86
+        },
+        {
+          "name": "OverlayInsideRawPageBuffer",
+          "file": "D:\/Work\/DB_Scratch\/Database\/tests\/bitmap_page_test.cpp",
+          "line": 107
+        }
+      ]
+    }
+  ]
+}

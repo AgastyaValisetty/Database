@@ -1,0 +1,5 @@
+if(EXISTS "D:/Work/DB_Scratch/Database/build/disk_manager_test_e3b0c442_tests.cmake")
+  include("D:/Work/DB_Scratch/Database/build/disk_manager_test_e3b0c442_tests.cmake")
+else()
+  add_test(disk_manager_test_NOT_BUILT disk_manager_test_NOT_BUILT)
+endif()

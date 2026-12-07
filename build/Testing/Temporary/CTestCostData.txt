@@ -1,0 +1,16 @@
+DiskManagerTest.WriteAndReadSinglePage 4 0.0118189
+DiskManagerTest.PersistenceAcrossReopen 3 0.00733627
+DiskManagerTest.RandomOffsetAccessAndOverwrite 4 0.00224657
+DiskManagerTest.ReadPastEndOfFileReturnsZeros 4 0.00309027
+DiskManagerTest.NegativePageIdThrows 3 0.00486377
+BitmapPageTest.InitialStateAllFree 3 0.0070227
+BitmapPageTest.AllocateAndDeallocatePages 1 0.0171075
+BitmapPageTest.ReusesLowestFreedOffset 2 0.0110653
+BitmapPageTest.FillToCapacityAndReclaim 3 0.0043229
+BitmapPageTest.OverlayInsideRawPageBuffer 3 0.0052647
+BitmapPage.DoubleFreeAndOutOfBoundsReturnFalse 1 0.0109692
+BitmapPageTest.AllocateAndDeallocateBasic 2 0.0143667
+BitmapPageTest.DoubleFreeAndOutOfBoundsReturnFalse 2 0.0084653
+DiskManagerTest.PersistenceAndFreeSpaceAcrossReopen 1 0.0221346
+DiskManagerTest.InvalidOperationsThrow 1 0.0174382
+---

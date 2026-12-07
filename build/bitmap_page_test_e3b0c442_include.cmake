@@ -1,0 +1,5 @@
+if(EXISTS "D:/Work/DB_Scratch/Database/build/bitmap_page_test_e3b0c442_tests.cmake")
+  include("D:/Work/DB_Scratch/Database/build/bitmap_page_test_e3b0c442_tests.cmake")
+else()
+  add_test(bitmap_page_test_NOT_BUILT bitmap_page_test_NOT_BUILT)
+endif()
