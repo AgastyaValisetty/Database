@@ -47,6 +47,37 @@ bool BufferPoolManager::find_victim_frame(frame_id_t& frame_id) {
     // 3. Every single frame in RAM is currently pinned
     return false;
 }
+Page* BufferPoolManager::fetch_page(page_id_t page_id) {
+    if (page_id == INVALID_PAGE_ID) {
+        return nullptr;
+    }
 
+    // Cache hit: page is already in the buffer pool aka RAM
+    const auto it = page_table_.find(page_id);
+    if (it != page_table_.end()) {
+        const frame_id_t frame_id = it->second;
+        Page& page = pages_[frame_id];
+        page.increment_pin_count(); // Increment pin count
+        replacer_.pin(frame_id); // Mark as pinned in the LRUReplacer
+        return &page;
+    }
+
+    // Cache Miss: page is not in the buffer pool, need to load it from disk
+    frame_id_t frame_id = INVALID_FRAME_ID;
+    if(!find_victim_frame(frame_id)){
+        return nullptr; // All frames are pinned, cannot evict any page
+    }
+    Page& page = pages_[frame_id];
+    page.reset_memory(); // Clear the page's memory
+    page.set_page_id(page_id); // Set the page ID
+    page.increment_pin_count(); // Increment pin count
+    page.set_dirty(false); // Reset dirty flag
+
+    disk_manager_->read_page(page_id, page.get_data()); // Load page data from disk
+
+    page_table_[page_id] = frame_id; // Update the page table
+    replacer_.pin(frame_id); // Mark as pinned in the LRUReplacer
+    return &page;
+}
 
 }
