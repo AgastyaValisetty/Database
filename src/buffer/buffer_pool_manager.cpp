@@ -116,7 +116,56 @@ Page* BufferPoolManager::new_page(page_id_t& page_id){
         free_list_.push_front(frame_id);
         return nullptr;
     }
-    
-    
+
+    page_id = allocated_id; // Output the allocated page ID
+    Page& page = pages_[frame_id];
+    page.reset_memory(); // Clear the page's memory
+    page.set_page_id(page_id); // Set the page ID
+    page.set_pin_count(1); // Set pin count to 1 (pinned)
+    page.set_dirty(false); // Reset dirty flag
+
+    //persist the initial zeroed 4KB page onto the disk
+    disk_manager_ -> write_page(page_id, page.get_data());
+
+    page_table_[page_id] = frame_id; // Update the page table
+    replacer_.pin(frame_id); // Mark as pinned in the LRUReplacer
+    return &page;
 }
+
+bool BufferPoolManager::delete_page(page_id_t page_id) {
+    const auto it = page_table_.find(page_id);
+
+    if(it != page_table_.end()){
+        const frame_id_t frame_id = it->second;
+        Page& page = pages_[frame_id];
+
+        //refuse to delete page bcuz its pinned 
+        if(page.get_pin_count() > 0){
+            return false;
+        }
+
+        replacer_.pin(frame_id); // Mark as pinned in the LRUReplacer to prevent eviction during deletion
+        page_table_.erase(page_id); // Remove from page table
+        page.reset_memory(); // Clear the page's memory
+        page.set_page_id(INVALID_PAGE_ID); // Reset page ID
+        page.set_pin_count(0); // Reset pin count
+        page.set_dirty(false); // Reset dirty flag
+
+        free_list_.push_back(frame_id); // Return the frame to the free list
+    }
+
+    disk_manager_->deallocate_page(page_id); // Deallocate the page on disk
+    return true;
+}
+
+void BufferPoolManager::flush_all_pages() {
+    for (auto& [page_id, frame_id] : page_table_) {
+        Page& page = pages_[frame_id];
+        if (page.is_dirty()) {
+            disk_manager_->write_page(page_id, page.get_data());
+            page.set_dirty(false); // Reset dirty flag after flushing
+        }
+    }
+}
+
 }

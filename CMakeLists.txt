@@ -8,6 +8,7 @@ add_library(database_lib
     src/storage/disk_manager.cpp
     src/storage/bitmap_page.cpp
     src/buffer/lru_replacer.cpp
+    src/buffer/buffer_pool_manager.cpp
 )
 
 target_include_directories(database_lib PUBLIC include)
@@ -34,3 +35,7 @@ gtest_discover_tests(bitmap_page_test)
 add_executable(lru_replacer_test tests/lru_replacer_test.cpp)
 target_link_libraries(lru_replacer_test PRIVATE database_lib GTest::gtest_main)
 gtest_discover_tests(lru_replacer_test)
+
+add_executable(buffer_pool_manager_test tests/buffer_pool_manager_test.cpp)
+target_link_libraries(buffer_pool_manager_test PRIVATE database_lib GTest::gtest_main)
+gtest_discover_tests(buffer_pool_manager_test)

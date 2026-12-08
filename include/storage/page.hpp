@@ -28,6 +28,8 @@ namespace db {
         void set_page_id(page_id_t page_id) { page_id_ = page_id; }
         void set_dirty(bool dirty) { is_dirty_ = dirty; }
         void set_pin_count(int pin_count) { pin_count_ = pin_count; }
+        void increment_pin_count() { ++pin_count_; }
+        void decrement_pin_count() { if(pin_count_ > 0) --pin_count_; }
         void reset_pin_count() { pin_count_ = 0; }
         //Zero out the 4KB payload
         void reset_memory() { std::memset(data_, 0, PAGE_SIZE); }
