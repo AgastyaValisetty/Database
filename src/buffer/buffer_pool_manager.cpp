@@ -79,5 +79,44 @@ Page* BufferPoolManager::fetch_page(page_id_t page_id) {
     replacer_.pin(frame_id); // Mark as pinned in the LRUReplacer
     return &page;
 }
+bool BufferPoolManager::unpin_page(page_id_t page_id, bool is_dirty) {
+    const auto it = page_table_.find(page_id);
+    if(it == page_table_.end()){
+        return false; // Page not found in the buffer pool
+    }
 
+    const frame_id_t frame_id = it->second;
+    Page& page = pages_[frame_id];
+
+    if(page.get_pin_count() <= 0){
+        return false; // Page is already unpinned
+    }
+
+    if(is_dirty){
+        page.set_dirty(true); // Mark the page as dirty if modified
+    }
+
+    page.set_pin_count(page.get_pin_count() - 1); // Decrement pin count
+    if(page.get_pin_count() == 0){
+        replacer_.unpin(frame_id); // Mark as unpinned in the LRUReplacer (it makes me slightly uncmofortable that this upin has to be dealt with 2 seperate times once to mark in page object once in the lru object but i cant be bothered to fix it for now)     
+    }
+    return true;
+}
+
+Page* BufferPoolManager::new_page(page_id_t& page_id){
+    //check for an available ram fram ebfore we bother to allocate smtg on disk
+
+    frame_id_t frame_id = INVALID_FRAME_ID;
+    if(!find_victim_frame(frame_id)){
+        return nullptr; // All frames are pinned, cannot evict any page
+    }
+    const page_id_t allocated_id = disk_manager_->allocate_page(); // Allocate a new page on disk
+    if (allocated_id == INVALID_PAGE_ID) {
+        // Bitmap is full—return the reserved frame back to free_list_
+        free_list_.push_front(frame_id);
+        return nullptr;
+    }
+    
+    
+}
 }

@@ -27,9 +27,8 @@ namespace db {
         //In memory metadata setters
         void set_page_id(page_id_t page_id) { page_id_ = page_id; }
         void set_dirty(bool dirty) { is_dirty_ = dirty; }
-        void increment_pin_count() { ++pin_count_; }
-        void decrement_pin_count() { --pin_count_; }
-
+        void set_pin_count(int pin_count) { pin_count_ = pin_count; }
+        void reset_pin_count() { pin_count_ = 0; }
         //Zero out the 4KB payload
         void reset_memory() { std::memset(data_, 0, PAGE_SIZE); }
 
