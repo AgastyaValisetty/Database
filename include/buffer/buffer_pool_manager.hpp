@@ -45,6 +45,9 @@ public:
 
     std::size_t get_pool_size() const { return pool_size_; }
 
+        // RAII helpers that return an auto-unpinning PageGuard (invalid guard if pool is saturated)
+    PageGuard fetch_page_guard(page_id_t page_id);
+    PageGuard new_page_guard(page_id_t& page_id);
 private:
     //helper: grabs a frame from free_list_ first or evicts an unpinned frame via replacer_
     bool find_victim_frame(frame_id_t& frame_id);
@@ -65,9 +68,7 @@ private:
     std::list<frame_id_t> free_list_; //list of frame_ids that are currently free and available for allocation
 
         
-    // RAII helpers that return an auto-unpinning PageGuard (invalid guard if pool is saturated)
-    PageGuard fetch_page_guard(page_id_t page_id);
-    PageGuard new_page_guard(page_id_t& page_id);
+
 };
 
 }

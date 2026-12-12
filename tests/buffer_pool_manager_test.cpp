@@ -212,7 +212,5 @@ TEST_F(BufferPoolManagerTest, FlushAllPagesPersistsAcrossRestart) {
         EXPECT_EQ(std::memcmp(p2->get_data(), msg2.data(), msg2.size()), 0);
     }
 }
-// RAII helpers that return an auto-unpinning PageGuard (invalid guard if pool is saturated)
-PageGuard fetch_page_guard(page_id_t page_id);
-PageGuard new_page_guard(page_id_t& page_id);
+
 }  // namespace db
