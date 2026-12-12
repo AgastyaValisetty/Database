@@ -9,8 +9,8 @@ add_library(database_lib
     src/storage/bitmap_page.cpp
     src/buffer/lru_replacer.cpp
     src/buffer/buffer_pool_manager.cpp
+    src/buffer/page_guard.cpp
 )
-
 target_include_directories(database_lib PUBLIC include)
 
 include(FetchContent)
@@ -39,3 +39,7 @@ gtest_discover_tests(lru_replacer_test)
 add_executable(buffer_pool_manager_test tests/buffer_pool_manager_test.cpp)
 target_link_libraries(buffer_pool_manager_test PRIVATE database_lib GTest::gtest_main)
 gtest_discover_tests(buffer_pool_manager_test)
+
+add_executable(page_guard_test tests/page_guard_test.cpp)
+target_link_libraries(page_guard_test PRIVATE database_lib GTest::gtest_main)
+gtest_discover_tests(page_guard_test)

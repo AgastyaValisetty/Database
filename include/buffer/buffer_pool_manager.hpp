@@ -4,7 +4,7 @@
 #include <list>
 #include <memory>
 #include <unordered_map>
-
+#include "buffer/page_guard.hpp"
 #include "buffer/lru_replacer.hpp"
 #include "common/types.hpp"
 #include "storage/disk_manager.hpp"
@@ -63,5 +63,11 @@ private:
 
 
     std::list<frame_id_t> free_list_; //list of frame_ids that are currently free and available for allocation
+
+        
+    // RAII helpers that return an auto-unpinning PageGuard (invalid guard if pool is saturated)
+    PageGuard fetch_page_guard(page_id_t page_id);
+    PageGuard new_page_guard(page_id_t& page_id);
 };
+
 }

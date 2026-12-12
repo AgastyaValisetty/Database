@@ -1,7 +1,7 @@
 #include "common/types.hpp"
 #include "buffer/lru_replacer.hpp"
 #include "buffer/buffer_pool_manager.hpp"
-
+#include "buffer/page_guard.hpp"
 #include <stdexcept>
 
 namespace db {
@@ -166,6 +166,16 @@ void BufferPoolManager::flush_all_pages() {
             page.set_dirty(false); // Reset dirty flag after flushing
         }
     }
+}
+
+PageGuard BufferPoolManager::fetch_page_guard(page_id_t page_id) {
+    Page* page = fetch_page(page_id);
+    return page != nullptr ? PageGuard(this, page) : PageGuard();
+}
+
+PageGuard BufferPoolManager::new_page_guard(page_id_t& page_id) {
+    Page* page = new_page(page_id);
+    return page != nullptr ? PageGuard(this, page) : PageGuard();
 }
 
 }
